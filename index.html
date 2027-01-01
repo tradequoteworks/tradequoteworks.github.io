@@ -28,6 +28,8 @@ input,select,textarea{width:100%;padding:11px;border:1px solid #c9cfcc;border-ra
 .skip:focus,.skip:focus-visible{top:8px}
 :focus-visible{outline:3px solid #1F4D35;outline-offset:2px}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}.chk input{width:auto;margin-top:4px}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:bold;font-size:16px;margin-bottom:4px;padding:0}
+.choice{display:flex;gap:10px;align-items:flex-start;font-weight:normal;font-size:16px;margin:6px 0}.choice input{width:auto;margin-top:4px}
 footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .mock{background:#FFF4D6;text-align:center;font-size:13px;padding:6px}
 .draft{background:#FFF4D6;padding:10px 0;font-size:14px}
@@ -83,6 +85,11 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <div><label for="job-price">Your selling price</label><input id="job-price" name="selling_price" placeholder="Your price for this job"></div>
 <div class="f"><label for="job-address">Installation address</label><textarea id="job-address" name="installation_address" rows="3" placeholder="Where the work will be done"></textarea></div>
 <div class="f"><label for="job-details">Job details</label><textarea id="job-details" name="job_details" rows="4" required placeholder="What you are fitting, what is included, and anything to leave out"></textarea></div>
+<fieldset class="f"><legend>Mains power supply</legend>
+<label class="choice"><input type="radio" name="mains_power_supply" value="Included" required> Included</label>
+<label class="choice"><input type="radio" name="mains_power_supply" value="Excluded" required> Excluded</label>
+<label class="choice"><input type="radio" name="mains_power_supply" value="By others" required> By others</label>
+</fieldset>
 <div><label for="job-photo-1">Photo or plan 1</label><input id="job-photo-1" name="photo_1" type="file" accept="image/*,application/pdf"></div>
 <div><label for="job-photo-2">Photo or plan 2</label><input id="job-photo-2" name="photo_2" type="file" accept="image/*,application/pdf"></div>
 <div><label for="job-photo-3">Photo or plan 3</label><input id="job-photo-3" name="photo_3" type="file" accept="image/*,application/pdf"></div>
