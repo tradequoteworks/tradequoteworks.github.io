@@ -6,3 +6,4 @@ footer{background:var(--c);color:#cfd4d2;padding:24px 0;font-size:14px}footer a{
 .skip{position:absolute;left:8px;top:-48px;background:#fff;color:var(--g);padding:10px 14px;font-weight:bold;z-index:20;border:2px solid var(--g);border-radius:6px}
 .skip:focus,.skip:focus-visible{top:8px}
 :focus-visible{outline:3px solid #1F4D35;outline-offset:2px}
+.count-edit{background:#FFF4D6;border:1px dashed #C0392B;padding:10px 14px;border-radius:6px;margin:0 0 16px}

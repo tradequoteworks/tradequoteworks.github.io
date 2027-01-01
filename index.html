@@ -9,6 +9,7 @@ header{border-bottom:1px solid #e3e6e4;background:#fff}header .w{display:flex;al
 header picture{display:block;line-height:0}header img{height:40px;width:auto}nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}nav a{color:var(--g);font-weight:bold;text-decoration:none}
 .btn{display:inline-block;background:var(--g);color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;border:0;font-size:16px;cursor:pointer}
 .btn.o{background:#fff;color:var(--g);border:2px solid var(--g)}
+.btn[disabled],.btn.placeholder{opacity:.85;cursor:not-allowed}
 .hero{background:var(--bg);padding:56px 0}.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 h1{font-size:40px;line-height:1.15;margin:0 0 16px;color:var(--c)}h1 span{color:var(--g)}h2{font-size:28px;margin:0 0 24px}
 .lead{font-size:19px;color:var(--l);margin:0 0 24px}.ticks{list-style:none;padding:0;margin:0 0 28px}.ticks li{padding-left:28px;position:relative;margin:6px 0}
@@ -29,17 +30,24 @@ input,select,textarea{width:100%;padding:11px;border:1px solid #c9cfcc;border-ra
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}.chk input{width:auto;margin-top:4px}
 footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .mock{background:#FFF4D6;text-align:center;font-size:13px;padding:6px}
+.draft{background:#FFF4D6;padding:10px 0;font-size:14px}
+.count-edit{background:#FFF4D6;border:1px dashed #C0392B;padding:10px 14px;border-radius:6px;margin:0 0 16px}
+.faq details{background:#fff;border:1px solid #e3e6e4;border-radius:8px;padding:14px 16px;margin:0 0 10px}
+.faq summary{font-weight:bold;cursor:pointer}
+.routes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 18px}
+.hint{font-size:14px;color:var(--l)}
 @media(max-width:760px){.hero .w,.steps,.prices,form{grid-template-columns:1fr}h1{font-size:30px}header img{height:32px}header .w{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav{width:100%}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="w"><a href="index.html"><picture><source srcset="logo_flat.webp" type="image/webp"><img src="logo_flat.png" alt="Trade Quote Works" width="341" height="120"></picture></a><nav><a href="quote.html">Try a quote</a><a href="#enquiry">Send an enquiry</a></nav></div></header>
+<div class="draft"><div class="w">Draft for Darren to review. Not live copy.</div></div>
+<header><div class="w"><a href="index.html"><picture><source srcset="logo_flat.webp" type="image/webp"><img src="logo_flat.png" alt="Trade Quote Works" width="341" height="120"></picture></a><nav><a href="quote.html">Try a sample</a><a href="#send-job">Send a job</a><a href="#faq">FAQ</a></nav></div></header>
 <main id="main">
 <div class="hero"><div class="w"><div>
-<h1>Fast, professional quotes <span>that win jobs.</span></h1>
-<p class="lead">Out on the road with no time to sit at a computer? Send us the job details from your van and we send back a clean quote with your logo on it, the same day. A real time saver that makes you look like a proper professional company.</p>
-<ul class="ticks"><li>Built for domestic air con installers</li><li>Your logo, your prices and your name on every quote</li><li>No software to learn. Just send a photo, voice note or text</li><li>Your first basic quote is free</li></ul>
-<a class="btn" href="quote.html">Try 1 quote free</a> <a class="btn o" href="#enquiry">Send an enquiry</a> <a class="btn o" href="#sample">See a sample</a>
-<p class="cap" style="text-align:left">Try one basic quote in your browser, or send an enquiry and we will write it. No card needed.</p></div>
+<h1>Quotes written for <span>air con installers.</span></h1>
+<p class="lead">Send the job details from site or the van. We write the quote with your name, your prices and your logo. You check it, approve it, and send it to your customer.</p>
+<ul class="ticks"><li>Built for domestic air con installers</li><li>Your logo, your prices and your name on every quote</li><li>No software to learn. Just send a photo, voice note or text</li><li class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included.</li></ul>
+<a class="btn" href="quote.html">Try a sample quote</a> <a class="btn o" href="#send-job">Send a job</a> <a class="btn o" href="#sample">See a sample</a>
+<p class="cap" style="text-align:left">Try a sample in your browser, or send the job and we will write it. Nothing in the sample trial is uploaded.</p></div>
 <div class="sample" id="sample"><span class="tag">SAMPLE</span><picture><source srcset="sample_quote.webp" type="image/webp"><img src="sample_quote.jpg" alt="Sample quote for a fictional installer" width="1020" height="1449"></picture><div class="cap">Sample quote for a made up installer. All names and prices are examples.</div></div>
 </div></div>
 <section><div class="w"><h2>How it works</h2><div class="steps">
@@ -47,14 +55,52 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <div class="card"><div class="num">2</div><h3>We write it up</h3><p>We turn it into a proper quote with what is included, what is not, and the total clearly shown. Usually back the same working day.</p></div>
 <div class="card"><div class="num">3</div><h3>You tick to approve</h3><p>Check it over, tick to approve, and send it to your customer. Nothing goes out without your OK.</p></div>
 </div></div></section>
-<section class="alt"><div class="w"><h2>Simple prices</h2><div class="prices">
-<div class="card"><h3>Try it</h3><div class="price">Free</div><p>Your first basic quote is free. No card needed.</p></div>
-<div class="card pop"><h3>Basic quote</h3><div class="price">£5</div><p>Per basic quote after the first. No contract.</p></div>
+<section class="alt" id="prices"><div class="w"><h2>Simple prices</h2>
+<p class="count-edit">Free quote count, change this number only: <strong id="free-quote-count">3</strong></p>
+<div class="prices">
+<div class="card"><h3>Try it</h3><div class="price">Free</div><p class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included.</p></div>
+<div class="card pop"><h3>Basic quote</h3><div class="price">£5</div><p>Per basic quote, with your logo included. No contract.</p></div>
 <div class="card"><h3>Bulk packs</h3><div class="price">Later</div><p>Bulk packs are coming later.</p></div>
-</div><p class="lead" style="margin-top:18px;font-size:16px">Your first basic quote is free. No card needed. After that, the price is £5 per basic quote. Bulk packs are coming later.</p></div></section>
+</div><p class="lead offer-copy" style="margin-top:18px;font-size:16px">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included. Bulk packs are coming later.</p></div></section>
 <section><div class="w"><div class="note"><h3 style="margin-top:0">You stay in charge of your quote</h3><p>We write and lay out the quote from the details you give us. You set the price and the scope, and you must check and approve every quote before it goes to your customer. Once you tick to approve, the quote is yours and you are responsible for what it says. Trade Quote Works is not liable for its content or prices. Trade Quote Works does not survey jobs or give technical advice.</p></div></div></section>
+<section class="alt" id="send-job"><div class="w"><h2>Send a job</h2>
+<p class="lead">Send the job details, a photo of your notes or the site, and your logo. We write the quote for you to check.</p>
+<p class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included.</p>
+<div class="routes">
+<a class="btn" href="mailto:info@tradequoteworks.co.uk">Email your job to info@tradequoteworks.co.uk</a>
+<button class="btn o placeholder" type="button" disabled>WhatsApp [TQW WHATSAPP NUMBER]</button>
+</div>
+<p class="hint">WhatsApp is not connected yet. The number above is a placeholder and is not linked to a real phone number. Or email your job to <a href="mailto:info@tradequoteworks.co.uk">info@tradequoteworks.co.uk</a>.</p>
+<form action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="access_key" value="[WEB3FORMS ACCESS KEY]">
+<input type="hidden" name="subject" value="New Trade Quote Works job">
+<input type="hidden" name="from_name" value="Trade Quote Works website">
+<input type="hidden" name="redirect" value="https://tradequoteworks.co.uk/thanks.html">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+<div><label for="job-name">Your name</label><input id="job-name" name="name" required placeholder="Joe Example"></div>
+<div><label for="job-business">Business name</label><input id="job-business" name="business" placeholder="Example Air Con Ltd"></div>
+<div><label for="job-phone">Mobile</label><input id="job-phone" name="phone" type="tel" placeholder="07000 000000"></div>
+<div><label for="job-email">Email</label><input id="job-email" name="email" type="email" required placeholder="you@example.co.uk"></div>
+<div><label for="job-customer">Customer name</label><input id="job-customer" name="customer_name" placeholder="Customer name"></div>
+<div><label for="job-price">Your selling price</label><input id="job-price" name="selling_price" placeholder="Your price for this job"></div>
+<div class="f"><label for="job-address">Installation address</label><textarea id="job-address" name="installation_address" rows="3" placeholder="Where the work will be done"></textarea></div>
+<div class="f"><label for="job-details">Job details</label><textarea id="job-details" name="job_details" rows="4" required placeholder="What you are fitting, what is included, and anything to leave out"></textarea></div>
+<div><label for="job-photo">Photo of notes, a survey sheet or the site</label><input id="job-photo" name="job_photo" type="file" accept="image/*,.pdf"></div>
+<div><label for="job-logo">Your logo</label><input id="job-logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp"></div>
+<div class="f"><label class="chk" for="job-consent"><input id="job-consent" type="checkbox" name="consent" value="yes" required><span>I agree to the <a href="terms.html">installer terms</a> and have read the <a href="privacy.html">privacy policy</a>. I understand I must check and approve every quote before it is sent.</span></label></div>
+<div class="f"><button class="btn" type="submit">Send job</button></div>
+<p class="f hint">This draft form still has a placeholder Web3Forms key, so it will not deliver a real job until Darren adds the live key.</p>
+</form></div></section>
+<section id="faq"><div class="w"><h2>FAQ</h2><div class="faq">
+<details open><summary>What should I send?</summary><p>Send the customer name, the installation address, what you are fitting, what is included and excluded, and your selling price. A photo of your notes or the site helps. Add your logo if you want it on the quote. You can use the form above, or email your job to info@tradequoteworks.co.uk.</p></details>
+<details><summary>What does it cost?</summary><p class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included. Bulk packs are coming later.</p></details>
+<details><summary>How long does it take?</summary><p>Turnaround: [TO CONFIRM].</p></details>
+<details><summary>What is the free sample, and what if you write the quote?</summary><p>The free sample is a demo in your browser. You can load a fictional job, edit it and download a DEMO PDF. Nothing is uploaded. If you want us to write a real quote, send the job. We write it from the details you give us. You still check and approve it before it goes to your customer.</p></details>
+<details><summary>Who approves the quote?</summary><p>You do. The installer always checks and approves every quote, and is responsible for the content and the prices. Trade Quote Works is not liable for its content or prices.</p></details>
+</div></div></section>
 <section class="alt" id="enquiry"><div class="w"><h2>Send an enquiry</h2>
-<p class="lead">Ask us to write the quote for you. Your first basic quote is free. No card needed. Or <a href="quote.html">try one basic quote in your browser</a>.</p>
+<p class="lead">Ask a question about the service. To send a real job, use <a href="#send-job">Send a job</a>. Or <a href="quote.html">try a sample quote in your browser</a>.</p>
+<p class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included.</p>
 <form action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="588704e4-e474-4f9c-bc24-c46c38b32498">
 <input type="hidden" name="subject" value="New Trade Quote Works enquiry">
@@ -69,4 +115,5 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <div class="f"><button class="btn" type="submit">Send enquiry</button></div></form></div></section>
 </main>
 <footer><div class="w"><div><strong>Trade Quote Works</strong><br>info@tradequoteworks.co.uk<br>Mobile 07850 968594</div><div>Darren Brown trading as Trade Quote Works<br>Address: 13A Folly View, Stanstead Abbotts, Hertfordshire, SG12 8AY | ICO registration [ICO NUMBER]<br><a href="quote.html" style="color:#fff">Try a quote</a> | <a href="privacy.html" style="color:#fff">Privacy policy</a> | <a href="terms.html" style="color:#fff">Installer terms</a></div></div></footer>
+<script src="offer-count.js"></script>
 </body></html>

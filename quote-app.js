@@ -584,6 +584,17 @@
     renderFacts(rows);
   });
 
+  var typeNotesToggle = document.getElementById('type-notes-toggle');
+  var typeNotes = document.getElementById('type-notes');
+  if (typeNotesToggle && typeNotes) {
+    typeNotesToggle.addEventListener('click', function () {
+      var open = typeNotes.hidden;
+      typeNotes.hidden = !open;
+      typeNotesToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      typeNotesToggle.textContent = open ? 'Hide type notes' : 'Show type notes';
+    });
+  }
+
   document.getElementById('profile-toggle').addEventListener('click', function () {
     var open = profileFields.hidden;
     profileFields.hidden = !open;
