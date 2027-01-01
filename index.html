@@ -90,6 +90,7 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <label class="choice"><input type="radio" name="mains_power_supply" value="Excluded" required> Excluded</label>
 <label class="choice"><input type="radio" name="mains_power_supply" value="By others" required> By others</label>
 </fieldset>
+<div class="f" id="mains-power-notes-wrap"><label for="mains-power-notes">Mains power notes</label><textarea id="mains-power-notes" name="mains_power_notes" rows="3"></textarea><p class="hint">Distance from the consumer unit to the outdoor unit, is there a spare way, cable route, and anything awkward. We work out the power needs from the model details.</p></div>
 <div><label for="job-photo-1">Photo or plan 1</label><input id="job-photo-1" name="photo_1" type="file" accept="image/*,application/pdf"></div>
 <div><label for="job-photo-2">Photo or plan 2</label><input id="job-photo-2" name="photo_2" type="file" accept="image/*,application/pdf"></div>
 <div><label for="job-photo-3">Photo or plan 3</label><input id="job-photo-3" name="photo_3" type="file" accept="image/*,application/pdf"></div>
@@ -124,4 +125,22 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 </main>
 <footer><div class="w"><div><strong>Trade Quote Works</strong><br>info@tradequoteworks.co.uk<br>Mobile 07850 968594</div><div>Darren Brown trading as Trade Quote Works<br>Address: 13A Folly View, Stanstead Abbotts, Hertfordshire, SG12 8AY | ICO registration [ICO NUMBER]<br><a href="quote.html" style="color:#fff">Try a quote</a> | <a href="privacy.html" style="color:#fff">Privacy policy</a> | <a href="terms.html" style="color:#fff">Installer terms</a></div></div></footer>
 <script src="offer-count.js"></script>
+<script>
+(function () {
+  var wrap = document.getElementById('mains-power-notes-wrap');
+  var notes = document.getElementById('mains-power-notes');
+  if (!wrap || !notes) return;
+  function sync() {
+    var included = document.querySelector('input[name="mains_power_supply"][value="Included"]');
+    var show = Boolean(included && included.checked);
+    wrap.hidden = !show;
+    notes.required = show;
+    if (!show) notes.value = '';
+  }
+  document.querySelectorAll('input[name="mains_power_supply"]').forEach(function (input) {
+    input.addEventListener('change', sync);
+  });
+  sync();
+})();
+</script>
 </body></html>
