@@ -167,7 +167,7 @@ check('homepage says no card needed', index.includes('No card needed'));
 check('homepage trial link', index.includes('href="quote.html"'));
 check('homepage enquiry link', index.includes('href="#enquiry"'));
 check('homepage keeps enquiry form', index.includes('action="https://api.web3forms.com/submit"') && index.includes('name="access_key" value="588704e4-e474-4f9c-bc24-c46c38b32498"') && index.includes('name="botcheck"') && index.includes('name="redirect" value="https://tradequoteworks.co.uk/thanks.html"') && index.includes('name="subject" value="New Trade Quote Works enquiry"'));
-check('homepage job form uses the same key', index.includes('name="subject" value="New job from the Trade Quote Works site"') && index.includes('id="send-job"') && index.includes('enctype="multipart/form-data"') && index.includes('name="photos"') && index.includes('name="logo"') && !index.includes('[WEB3FORMS') && !index.includes('[TO CONFIRM]') && !index.includes('[TQW WHATSAPP NUMBER]'));
+check('homepage job form uses the same key', index.includes('name="subject" value="New job from the Trade Quote Works site"') && index.includes('id="send-job"') && index.includes('enctype="multipart/form-data"') && index.includes('name="photo_1"') && index.includes('name="photo_2"') && index.includes('name="photo_3"') && index.includes('name="logo"') && !index.includes('name="photos"') && !index.includes('[WEB3FORMS') && !index.includes('[TO CONFIRM]') && !index.includes('[TQW WHATSAPP NUMBER]'));
 check('homepage has no github pages host', !index.includes('github.io'));
 check('sample image remains', index.includes('sample_quote.webp') && index.includes('sample_quote.jpg'));
 check('quote page has no web3forms', !quoteHtml.includes('web3forms'));
