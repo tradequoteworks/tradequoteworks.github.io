@@ -4,6 +4,7 @@ body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--c); li
 .w { max-width: 980px; margin: 0 auto; padding: 0 16px; }
 header { background: #fff; border-bottom: 1px solid var(--line); }
 header .w { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 12px; }
+header picture { display: block; line-height: 0; }
 header img { height: 40px; width: auto; }
 header nav { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
 header a.home { color: var(--g); font-weight: bold; text-decoration: none; }
@@ -46,6 +47,10 @@ footer { background: var(--c); color: #cfd4d2; padding: 28px 0 36px; font-size: 
 footer a { color: #fff; }
 .status { font-weight: bold; color: var(--g); }
 [hidden] { display: none !important; }
+.skip { position: absolute; left: 8px; top: -48px; background: #fff; color: var(--g); padding: 10px 14px; font-weight: bold; z-index: 20; border: 2px solid var(--g); border-radius: 6px; }
+.skip:focus, .skip:focus-visible { top: 8px; }
+:focus-visible { outline: 3px solid #1F4D35; outline-offset: 2px; }
+input, select, textarea { font-size: 16px; }
 @media (max-width: 700px) {
   h1 { font-size: 26px; }
   header img { height: 32px; }

@@ -6,14 +6,14 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--c);line-height:1.55}
 .w{max-width:1080px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #e3e6e4;background:#fff}header .w{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
-header img{height:40px}nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}nav a{color:var(--g);font-weight:bold;text-decoration:none}
+header picture{display:block;line-height:0}header img{height:40px;width:auto}nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}nav a{color:var(--g);font-weight:bold;text-decoration:none}
 .btn{display:inline-block;background:var(--g);color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;border:0;font-size:16px;cursor:pointer}
 .btn.o{background:#fff;color:var(--g);border:2px solid var(--g)}
 .hero{background:var(--bg);padding:56px 0}.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 h1{font-size:40px;line-height:1.15;margin:0 0 16px;color:var(--c)}h1 span{color:var(--g)}h2{font-size:28px;margin:0 0 24px}
 .lead{font-size:19px;color:var(--l);margin:0 0 24px}.ticks{list-style:none;padding:0;margin:0 0 28px}.ticks li{padding-left:28px;position:relative;margin:6px 0}
 .ticks li:before{content:"\2713";position:absolute;left:0;color:var(--g);font-weight:bold}
-.sample{position:relative}.sample img{width:100%;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.sample{position:relative}.sample picture,.sample img{width:100%;display:block}.sample img{border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.15);height:auto}
 .tag{position:absolute;top:12px;left:-10px;background:#C0392B;color:#fff;font-weight:bold;padding:6px 12px;border-radius:4px;font-size:13px}
 .cap{font-size:13px;color:var(--l);margin-top:10px;text-align:center}
 section{padding:56px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -22,20 +22,25 @@ section{padding:56px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);g
 .price{font-size:32px;font-weight:bold;color:var(--g);margin:8px 0}.pop{border:2px solid var(--g)}
 .note{background:#fff;border-left:5px solid var(--g);padding:20px 24px;border-radius:6px}
 form{display:grid;grid-template-columns:1fr 1fr;gap:14px}form .f{grid-column:1/-1}label{font-weight:bold;font-size:14px;display:block;margin-bottom:4px}
-input,select,textarea{width:100%;padding:11px;border:1px solid #c9cfcc;border-radius:6px;font-size:15px;font-family:inherit}
+input,select,textarea{width:100%;padding:11px;border:1px solid #c9cfcc;border-radius:6px;font-size:16px;font-family:inherit}
+.skip{position:absolute;left:8px;top:-48px;background:#fff;color:var(--g);padding:10px 14px;font-weight:bold;z-index:20;border:2px solid var(--g);border-radius:6px}
+.skip:focus,.skip:focus-visible{top:8px}
+:focus-visible{outline:3px solid #1F4D35;outline-offset:2px}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}.chk input{width:auto;margin-top:4px}
 footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .mock{background:#FFF4D6;text-align:center;font-size:13px;padding:6px}
 @media(max-width:760px){.hero .w,.steps,.prices,form{grid-template-columns:1fr}h1{font-size:30px}header img{height:32px}header .w{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav{width:100%}}
 </style></head><body>
-<header><div class="w"><a href="index.html"><img src="logo_flat.png" alt="Trade Quote Works"></a><nav><a href="quote.html">Try a quote</a><a href="#enquiry">Send an enquiry</a></nav></div></header>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w"><a href="index.html"><picture><source srcset="logo_flat.webp" type="image/webp"><img src="logo_flat.png" alt="Trade Quote Works" width="341" height="120"></picture></a><nav><a href="quote.html">Try a quote</a><a href="#enquiry">Send an enquiry</a></nav></div></header>
+<main id="main">
 <div class="hero"><div class="w"><div>
 <h1>Fast, professional quotes <span>that win jobs.</span></h1>
 <p class="lead">Out on the road with no time to sit at a computer? Send us the job details from your van and we send back a clean quote with your logo on it, the same day. A real time saver that makes you look like a proper professional company.</p>
 <ul class="ticks"><li>Built for domestic air con installers</li><li>Your logo, your prices and your name on every quote</li><li>No software to learn. Just send a photo, voice note or text</li><li>Your first basic quote is free</li></ul>
 <a class="btn" href="quote.html">Try 1 quote free</a> <a class="btn o" href="#enquiry">Send an enquiry</a> <a class="btn o" href="#sample">See a sample</a>
 <p class="cap" style="text-align:left">Try one basic quote in your browser, or send an enquiry and we will write it. No card needed.</p></div>
-<div class="sample" id="sample"><span class="tag">SAMPLE</span><img src="sample_quote.png" alt="Sample quote for a fictional installer"><div class="cap">Sample quote for a made up installer. All names and prices are examples.</div></div>
+<div class="sample" id="sample"><span class="tag">SAMPLE</span><picture><source srcset="sample_quote.webp" type="image/webp"><img src="sample_quote.jpg" alt="Sample quote for a fictional installer" width="1020" height="1449"></picture><div class="cap">Sample quote for a made up installer. All names and prices are examples.</div></div>
 </div></div>
 <section><div class="w"><h2>How it works</h2><div class="steps">
 <div class="card"><div class="num">1</div><h3>Send us the job</h3><p>Photo of your notes, a voice note or a quick text. Customer name, what you are fitting and your price.</p></div>
@@ -56,11 +61,12 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <input type="hidden" name="from_name" value="Trade Quote Works website">
 <input type="hidden" name="redirect" value="https://tradequoteworks.co.uk/thanks.html">
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-<div><label>Your name</label><input name="name" required placeholder="Joe Example"></div><div><label>Business name</label><input name="business" placeholder="Example Air Con Ltd"></div>
-<div><label>Mobile</label><input name="phone" type="tel" placeholder="07000 000000"></div><div><label>Email</label><input name="email" type="email" required placeholder="you@example.co.uk"></div>
-<div class="f"><label>Roughly how many quotes a month?</label><select name="quotes_per_month"><option>1 to 5</option><option>6 to 15</option><option>More than 15</option></select></div>
-<div class="f"><label>Anything else?</label><textarea name="message" rows="3" placeholder="Tell us about your business"></textarea></div>
-<div class="f"><label class="chk"><input type="checkbox" name="consent" value="yes" required><span>I agree to the <a href="terms.html">installer terms</a> and have read the <a href="privacy.html">privacy policy</a>. I understand I must check and approve every quote before it is sent.</span></label></div>
+<div><label for="enquiry-name">Your name</label><input id="enquiry-name" name="name" required placeholder="Joe Example"></div><div><label for="enquiry-business">Business name</label><input id="enquiry-business" name="business" placeholder="Example Air Con Ltd"></div>
+<div><label for="enquiry-phone">Mobile</label><input id="enquiry-phone" name="phone" type="tel" placeholder="07000 000000"></div><div><label for="enquiry-email">Email</label><input id="enquiry-email" name="email" type="email" required placeholder="you@example.co.uk"></div>
+<div class="f"><label for="enquiry-quotes">Roughly how many quotes a month?</label><select id="enquiry-quotes" name="quotes_per_month"><option>1 to 5</option><option>6 to 15</option><option>More than 15</option></select></div>
+<div class="f"><label for="enquiry-message">Anything else?</label><textarea id="enquiry-message" name="message" rows="3" placeholder="Tell us about your business"></textarea></div>
+<div class="f"><label class="chk" for="enquiry-consent"><input id="enquiry-consent" type="checkbox" name="consent" value="yes" required><span>I agree to the <a href="terms.html">installer terms</a> and have read the <a href="privacy.html">privacy policy</a>. I understand I must check and approve every quote before it is sent.</span></label></div>
 <div class="f"><button class="btn" type="submit">Send enquiry</button></div></form></div></section>
+</main>
 <footer><div class="w"><div><strong>Trade Quote Works</strong><br>info@tradequoteworks.co.uk<br>Mobile 07850 968594</div><div>Darren Brown trading as Trade Quote Works<br>Address: 13A Folly View, Stanstead Abbotts, Hertfordshire, SG12 8AY | ICO registration [ICO NUMBER]<br><a href="quote.html" style="color:#fff">Try a quote</a> | <a href="privacy.html" style="color:#fff">Privacy policy</a> | <a href="terms.html" style="color:#fff">Installer terms</a></div></div></footer>
 </body></html>

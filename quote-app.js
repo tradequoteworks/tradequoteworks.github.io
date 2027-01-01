@@ -126,9 +126,12 @@
     grid.className = 'grid';
     var kindWrap = document.createElement('div');
     kindWrap.className = 'full';
+    var kindId = 'fact-kind-' + index;
     var kindLabel = document.createElement('label');
+    kindLabel.htmlFor = kindId;
     kindLabel.textContent = 'What is it?';
     var kind = document.createElement('select');
+    kind.id = kindId;
     kind.dataset.key = 'kind';
     [
       ['', 'Select'],
@@ -186,9 +189,12 @@
   function factField(label, key, value, index, area, type) {
     var wrap = document.createElement('div');
     if (area) wrap.className = 'full';
+    var id = 'fact-' + key + '-' + index;
     var lab = document.createElement('label');
+    lab.htmlFor = id;
     lab.textContent = label;
     var input = area ? document.createElement('textarea') : document.createElement('input');
+    input.id = id;
     if (!area) input.type = type || 'text';
     input.dataset.key = key;
     input.value = value || '';
