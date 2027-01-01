@@ -13,7 +13,7 @@
   <div class="w">
     <a href="index.html"><picture><source srcset="logo_flat.webp" type="image/webp"><img src="logo_flat.png" alt="Trade Quote Works" width="341" height="120"></picture></a>
     <nav>
-      <a class="home" href="index.html#enquiry">Send an enquiry</a>
+      <a class="home" href="index.html#send-job">Send a job</a>
       <a class="home" href="index.html">Home</a>
     </nav>
   </div>
@@ -21,15 +21,16 @@
 <main id="main">
   <div class="w">
     <section class="card trial">
-      <h1>Try one basic quote free</h1>
-      <p>Your first basic quote is free and this trial does not take a card. After that, the price is £5 per basic quote. Bulk packs are coming later.</p>
-      <p>This trial stays in this browser. It does not send an enquiry, take a payment, or place an order. The draft it builds is a demo, not a final quotation. You must check and approve every quote before it is used. Trade Quote Works is not liable for its content or prices.</p>
-      <p>To ask us to write the quote, <a href="index.html#enquiry">send an enquiry</a>.</p>
+      <h1>Try a sample quote</h1>
       <div class="actions">
         <button class="btn" type="button" id="load-sample">Load sample job</button>
         <button class="btn secondary" type="button" id="clear-job">Clear job</button>
       </div>
-      <p class="hint">The sample is fictional and labelled DEMO. Every field stays editable. Working notes stay off the customer draft.</p>
+      <p class="hint">This is a demo. Nothing is uploaded. The sample is fictional and labelled DEMO. Every field stays editable. Working notes stay off the customer draft.</p>
+      <p class="count-edit">Free quote count, change this number only: <strong id="free-quote-count">3</strong></p>
+      <p class="offer-copy">First <span class="free-count">3</span> basic quotes free, no card needed, then £5 a quote with your logo included. Bulk packs are coming later.</p>
+      <p>This trial stays in this browser. It does not send an enquiry, take a payment, or place an order. The draft it builds is a demo, not a final quotation. You must check and approve every quote before it is used. Trade Quote Works is not liable for its content or prices.</p>
+      <p>To ask us to write the quote, <a href="index.html#send-job">send a job</a>.</p>
     </section>
 
     <section class="card" id="profile">
@@ -129,7 +130,9 @@
     <section class="card" id="preview-section">
       <h2>Draft preview</h2>
       <p id="ref-line" class="hint"></p>
-      <p class="hint">The preview is the PDF. Edits update it when the required facts are complete. Swipe sideways on a phone. Type stays at print size. Body 10.5pt, headings 13pt, system at a glance 9pt, prices 14pt. The file uses Arimo, which has the same character widths as Arial, so the PDF can carry the font.</p>
+      <p class="hint">The preview is the PDF. Edits update it when the required facts are complete. Swipe sideways on a phone.</p>
+      <p><button class="btn secondary small" type="button" id="type-notes-toggle" aria-expanded="false" aria-controls="type-notes">Show type notes</button></p>
+      <p class="hint" id="type-notes" hidden>Type stays at print size. Body 10.5pt, headings 13pt, system at a glance 9pt, prices 14pt. The file uses Arimo, which has the same character widths as Arial, so the PDF can carry the font.</p>
       <div id="preview" class="preview-scroll" aria-live="polite"></div>
     </section>
   </div>
@@ -143,7 +146,7 @@
     <strong>Trade Quote Works</strong><br>
     info@tradequoteworks.co.uk<br>
     The installer and customer in the sample are fictional.<br>
-    <a href="index.html">Home</a> | <a href="index.html#enquiry">Send an enquiry</a> | <a href="privacy.html">Privacy policy</a> | <a href="terms.html">Installer terms</a>
+    <a href="index.html">Home</a> | <a href="index.html#send-job">Send a job</a> | <a href="privacy.html">Privacy policy</a> | <a href="terms.html">Installer terms</a>
   </div>
 </footer>
 <script src="vendor/pdf-lib.min.js"></script>
@@ -151,6 +154,7 @@
 <script src="vendor/pdf.min.js"></script>
 <script src="quote-model.js"></script>
 <script src="quote-pdf.js"></script>
+<script src="offer-count.js"></script>
 <script src="quote-app.js"></script>
 </body>
 </html>
