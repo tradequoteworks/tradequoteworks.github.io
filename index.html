@@ -69,7 +69,7 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <button class="btn o placeholder" type="button" disabled>WhatsApp coming soon</button>
 </div>
 <p class="hint">WhatsApp is coming soon. Or email your job to <a href="mailto:info@tradequoteworks.co.uk">info@tradequoteworks.co.uk</a>.</p>
-<form action="https://api.web3forms.com/submit" method="POST">
+<form action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
 <input type="hidden" name="access_key" value="588704e4-e474-4f9c-bc24-c46c38b32498">
 <input type="hidden" name="subject" value="New job from the Trade Quote Works site">
 <input type="hidden" name="from_name" value="Trade Quote Works website">
@@ -83,7 +83,9 @@ footer{background:var(--c);color:#cfd4d2;padding:32px 0;font-size:14px}footer .w
 <div><label for="job-price">Your selling price</label><input id="job-price" name="selling_price" placeholder="Your price for this job"></div>
 <div class="f"><label for="job-address">Installation address</label><textarea id="job-address" name="installation_address" rows="3" placeholder="Where the work will be done"></textarea></div>
 <div class="f"><label for="job-details">Job details</label><textarea id="job-details" name="job_details" rows="4" required placeholder="What you are fitting, what is included, and anything to leave out"></textarea></div>
-<div class="f"><p>Got photos or your logo? Email them to <a href="mailto:info@tradequoteworks.co.uk">info@tradequoteworks.co.uk</a> with your name, and we will match them to your job.</p></div>
+<div><label for="job-photos">Photos or plans</label><input id="job-photos" name="photos" type="file" accept="image/*,application/pdf" multiple><p class="hint">Images or PDF. You can choose more than one file. Each file up to 5 MB.</p></div>
+<div><label for="job-logo">Your logo</label><input id="job-logo" name="logo" type="file" accept="image/*"><p class="hint">One image file, up to 5 MB.</p></div>
+<div class="f"><p>You can attach photos or your logo here, or email them to <a href="mailto:info@tradequoteworks.co.uk">info@tradequoteworks.co.uk</a> if easier.</p></div>
 <div class="f"><label class="chk" for="job-consent"><input id="job-consent" type="checkbox" name="consent" value="yes" required><span>I agree to the <a href="terms.html">installer terms</a> and have read the <a href="privacy.html">privacy policy</a>. I understand I must check and approve every quote before it is sent.</span></label></div>
 <div class="f"><button class="btn" type="submit">Send job</button></div>
 </form></div></section>
