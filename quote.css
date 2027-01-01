@@ -47,7 +47,6 @@ footer { background: var(--c); color: #cfd4d2; padding: 28px 0 36px; font-size: 
 footer a { color: #fff; }
 .status { font-weight: bold; color: var(--g); }
 [hidden] { display: none !important; }
-.count-edit { background: #FFF4D6; border: 1px dashed #C0392B; padding: 10px 14px; border-radius: 6px; margin: 0 0 12px; }
 .skip { position: absolute; left: 8px; top: -48px; background: #fff; color: var(--g); padding: 10px 14px; font-weight: bold; z-index: 20; border: 2px solid var(--g); border-radius: 6px; }
 .skip:focus, .skip:focus-visible { top: 8px; }
 :focus-visible { outline: 3px solid #1F4D35; outline-offset: 2px; }
